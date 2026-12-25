@@ -1,0 +1,5 @@
+record_id,person,outside_firm,system,level,started_on,ends_on,last_used_on
+A1,Pavel Horak,BrightGrid Networks,network console,admin,2025-08-11,,2025-09-19
+A2,Amara Diallo,,booking calendar,editor,2026-03-02,,2026-05-28
+A3,Quill & Marrow (tax advisers),Quill & Marrow,payroll files,view-only,2026-10-02,2026-10-30,2026-10-28
+A4,Felix Amsel,,booking calendar,admin,2022-05-02,,2026-12-22

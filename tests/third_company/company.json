@@ -1,0 +1,9 @@
+{
+  "note": "A third made-up company. Its messages and the right answers were written before the agent ever saw them.",
+  "name": "Larkmoor Storage",
+  "today": "2026-12-24",
+  "agreed_sources": ["Customer accounts", "Tech help", "Staff matters", "Yard and vans", "Customer mailbox", "Noticeboard"],
+  "groups": {
+    "Everyone in the yard": ["Ilse Vermeer", "Pedro Alves", "Yara Costa", "Theo Marsh"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "A fourth made-up company. Its messages and the right answers were written before the agent ever saw them.",
+  "name": "Thistledown Events",
+  "today": "2026-12-24",
+  "agreed_sources": ["Sales desk", "Shared inbox", "IT help", "People matters", "Crew room", "Company board"],
+  "groups": {
+    "Crew": ["Lotte Brandsma", "Nina Castellano", "Wes Harlow", "Amara Diallo", "Olu Bankole"],
+    "Thistledown accounts": ["Joan Whitby", "Idris Kaya"]
+  }
+}

@@ -1,0 +1,5 @@
+record_id,person,outside_firm,system,level,started_on,ends_on,last_used_on
+A-1,Dr Feldman,Locum doctor,patient records,full,2025-03-18,,2025-06-27
+A-2,frontdesk (shared login),,reception tablets,user,2026-01-13,,2026-12-23
+A-3,Paula Reyes,Nursing agency,rota system,user,2026-08-17,,2026-09-04
+A-4,Bea Santos,,rota system,admin,2023-05-02,,2026-12-23

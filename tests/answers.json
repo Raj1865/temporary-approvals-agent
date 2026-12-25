@@ -1,0 +1,17 @@
+{
+  "M01": {"what": "Corvane Retail, 10% off",            "status": "Past its end date", "end": "2024-06-30", "money": 150000, "owner": "Maya Fernandes",  "notice_days": 60, "warnings": ["M41"]},
+  "M04": {"what": "Marketing, shared admin login",      "status": "No end date",       "end": null,         "money": 0,      "owner": "Arjun Mehta",     "notice_days": 0},
+  "M05": {"what": "Dunmarrow Cafes, 8% off",            "status": "Past its end date", "end": "2025-12-31", "money": 17280,  "owner": "Maya Fernandes",  "notice_days": 30, "claims": ["M17"]},
+  "M06": {"what": "Sam Doyle, warehouse system admin",  "status": "Past its end date", "end": "2025-09-30", "money": 0,      "owner": "Arjun Mehta",     "notice_days": 0, "claims": ["M11"]},
+  "M07": {"what": "Orrinfell Interiors, 5% off",        "status": "Ended",             "end": "2025-09-30", "money": 0,      "owner": "Tom Okafor"},
+  "M13": {"what": "Night crew allowance",               "status": "Past its end date", "end": "2026-01-31", "money": 26400,  "owner": "Grace Whitfield", "notice_days": 30},
+  "M14": {"what": "Stock count double pay",             "status": "Ended",             "end": "2025-11-23", "money": 0,      "owner": "Grace Whitfield"},
+  "M15": {"what": "Quillhaven Foods, 12% off",          "status": "Made permanent",    "end": "2026-03-31", "money": 0,      "owner": "Maya Fernandes"},
+  "M19": {"what": "Pellworth Hotels, 15% off",          "status": "Still in time",     "end": "2027-01-31", "money": 0,      "owner": "Maya Fernandes"},
+  "M21": {"what": "Old VPN account",                    "status": "Past its end date", "end": "2026-06-03", "money": 0,      "owner": "Arjun Mehta",     "notice_days": 0},
+  "M22": {"what": "Pellworth Hotels, weekend support",  "status": "Past its end date", "end": "2026-05-31", "money": 8400,   "owner": "Elena Petrova",   "notice_days": 14},
+  "M23": {"what": "Ravi Iyer, finance folder",          "status": "Ended",             "end": "2026-05-15", "money": 0,      "owner": "Peter Novak"},
+  "M29": {"what": "Mei Tanaka, spare van",              "status": "Could not check",   "end": "2026-09-30", "money": 0,      "owner": "Daniel Cho"},
+  "M31": {"what": "Nadia Rahman, payroll system",       "status": "Past its end date", "end": "2026-11-13", "money": 0,      "owner": "Grace Whitfield", "notice_days": 0},
+  "M34": {"what": "Auditors, finance folder",           "status": "Still in time",     "end": "2027-02-28", "money": 0,      "owner": "Peter Novak"}
+}

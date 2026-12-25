@@ -1,0 +1,14 @@
+{
+  "S01":   {"what": "Marlpit Logistics, 20% off",        "status": "Past its end date", "end": "2025-07-31", "money": 27200, "owner": "Kofi Mensah",  "notice_days": 45},
+  "S02":   {"what": "Dr Feldman, patient records",       "status": "Past its end date", "end": "2025-06-30", "money": 0,     "owner": "Marek Nowak",  "notice_days": 0},
+  "S03":   {"what": "Yusuf Demir, acting lead pay",      "status": "Past its end date", "end": "2025-11-03", "money": 4550,  "owner": "Asha Patel",   "notice_days": 28},
+  "S05":   {"what": "Yoga group, free room",             "status": "Ended",             "end": "2025-08-31", "money": 0,     "owner": "Helen Zhou"},
+  "S06":   {"what": "Penrow School, 5% off",             "status": "Ended",             "end": "2025-12-31", "money": 0,     "owner": "Kofi Mensah"},
+  "S06-2": {"what": "Tidewell Hotel, 10% off, extended", "status": "Past its end date", "end": "2026-09-30", "money": 1800,  "owner": "Kofi Mensah",  "notice_days": 45},
+  "S08":   {"what": "Front desk shared login",           "status": "No end date",       "end": null,         "money": 0,     "owner": "Marek Nowak",  "notice_days": 0},
+  "S12":   {"what": "Saturday flu clinic pay",           "status": "Ended",             "end": "2026-05-31", "money": 0,     "owner": "Asha Patel"},
+  "S15":   {"what": "Paula Reyes, rota system",          "status": "Past its end date", "end": "2026-09-06", "money": 0,     "owner": "Marek Nowak",  "notice_days": 0},
+  "S16":   {"what": "Visitor parking bays",              "status": "Could not check",   "end": null,         "money": 0,     "owner": "Helen Zhou"},
+  "S18":   {"what": "Brantwood Gym, free training",      "status": "Still in time",     "end": "2027-01-31", "money": 0,     "owner": "Kofi Mensah"},
+  "S20":   {"what": "Rosa Klein, Mondays from home",     "status": "Still in time",     "end": "2027-02-28", "money": 0,     "owner": "Asha Patel"}
+}

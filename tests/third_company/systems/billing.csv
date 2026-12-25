@@ -1,0 +1,5 @@
+record_id,customer,price_per_month,discount_percent,started_on,ends_on,charge_day
+B-1,Wexcombe Antiques,2400,25,2025-04-01,,1
+B-2,Ottershaw Theatre,1800,15,2025-10-01,,1
+B-3,Kestrel Cycles,950,10,2026-02-09,,1
+B-4,Juniper Catering,1200,5,2026-08-01,,1

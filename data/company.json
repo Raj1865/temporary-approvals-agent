@@ -1,0 +1,24 @@
+{
+  "note": "Everything in this data folder is made up for the demo.",
+  "name": "Brightfen Packaging",
+  "today": "2026-12-24",
+  "agreed_sources": [
+    "Sales approvals",
+    "Billing requests",
+    "Customer mailbox",
+    "Customer support",
+    "IT tickets",
+    "HR approvals",
+    "Sales channel",
+    "Project channel",
+    "Warehouse channel",
+    "Company news"
+  ],
+  "groups": {
+    "Sales team": ["Maya Fernandes", "Tom Okafor", "Lena Brandt"],
+    "Support team": ["Elena Petrova"],
+    "Project team": ["Priya Nair", "Arjun Mehta", "Sofia Rossi", "Daniel Cho", "Ravi Iyer"],
+    "Warehouse team": ["Daniel Cho", "Ravi Iyer", "Chloe Martin", "Femi Adeyemi", "Lukas Weber", "Mei Tanaka", "Carlos Vega"],
+    "Brightfen accounts": ["Peter Novak", "Nadia Rahman", "Maya Fernandes", "Tom Okafor"]
+  }
+}

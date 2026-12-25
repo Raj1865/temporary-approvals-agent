@@ -1,0 +1,11 @@
+name,email,role,team_lead,left_on
+Vera Okonkwo,vera.okonkwo@larkmoor.example,Managing Director,,
+Sami Haddad,sami.haddad@larkmoor.example,Sales Manager,Vera Okonkwo,
+Ilse Vermeer,ilse.vermeer@larkmoor.example,Yard Manager,Vera Okonkwo,
+Noor Rahimi,noor.rahimi@larkmoor.example,Office and HR Manager,Vera Okonkwo,
+Callum Reid,callum.reid@larkmoor.example,IT Administrator,Vera Okonkwo,
+Greta Holm,greta.holm@larkmoor.example,Bookkeeper,Vera Okonkwo,
+Dana Whitlock,dana.whitlock@larkmoor.example,Sales Executive,Sami Haddad,2026-07-31
+Pedro Alves,pedro.alves@larkmoor.example,Driver,Ilse Vermeer,
+Yara Costa,yara.costa@larkmoor.example,Driver,Ilse Vermeer,
+Theo Marsh,theo.marsh@larkmoor.example,Yard Assistant,Ilse Vermeer,

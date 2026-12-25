@@ -1,0 +1,7 @@
+name,email,role,team_lead,left_on
+Clara Benning,clara.benning@fennwick.example,Managing Director,,
+Jonas Weld,jonas.weld@fennwick.example,Sales Manager,Clara Benning,
+Anika Rao,anika.rao@fennwick.example,Office and HR Manager,Clara Benning,
+Marco Vitale,marco.vitale@fennwick.example,Roastery Manager,Clara Benning,
+Ella Norwood,ella.norwood@fennwick.example,Roastery Assistant,Marco Vitale,
+Ben Hartley,ben.hartley@fennwick.example,Roastery Assistant,Marco Vitale,

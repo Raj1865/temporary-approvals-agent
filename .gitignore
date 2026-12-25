@@ -1,0 +1,12 @@
+# Local data
+my_data/
+workspace/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Environment and caches
+.venv/
+__pycache__/
+.pytest_cache/

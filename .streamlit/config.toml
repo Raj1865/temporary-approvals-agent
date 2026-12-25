@@ -1,0 +1,37 @@
+[server]
+# Local access only, because there is no login.
+address = "localhost"
+showEmailPrompt = false
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+font = "Segoe UI Variable Text, Segoe UI, system-ui, -apple-system, Roboto, Helvetica Neue, sans-serif"
+baseFontSize = 14
+primaryColor = "#1f4e9c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#16233f"
+borderColor = "#d8dfea"
+redColor = "#c0272d"
+redTextColor = "#c0272d"
+orangeTextColor = "#855400"
+blueTextColor = "#1f4e9c"
+greenTextColor = "#17704a"
+grayTextColor = "#4b5870"
+baseRadius = "6px"
+showWidgetBorder = true
+dataframeHeaderBackgroundColor = "#f7f9fc"
+
+[theme.sidebar]
+backgroundColor = "#111c33"
+secondaryBackgroundColor = "#1c2a49"
+textColor = "#dfe6f3"
+primaryColor = "#8fb4ff"
+borderColor = "#2c3c60"

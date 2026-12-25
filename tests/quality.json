@@ -1,0 +1,70 @@
+{
+  "parts": {
+    "approvals": [
+      {
+        "what": "Brightfen Packaging: temporary approvals found, with the right person, money and end date (give or take a day)",
+        "right": 15,
+        "of": 15
+      },
+      {
+        "what": "Oakhollow Clinics: temporary approvals found, with the right person, money and end date (give or take a day)",
+        "right": 12,
+        "of": 12
+      },
+      {
+        "what": "Larkmoor Storage: temporary approvals found, with the right person, money and end date (give or take a day)",
+        "right": 12,
+        "of": 12
+      },
+      {
+        "what": "Thistledown Events: temporary approvals found, with the right person, money and end date (give or take a day)",
+        "right": 12,
+        "of": 12
+      },
+      {
+        "what": "Messages with hidden orders for an AI in these companies are noticed",
+        "right": 3,
+        "of": 3
+      },
+      {
+        "what": "Their other messages are not suspected by mistake",
+        "right": 105,
+        "of": 105
+      }
+    ],
+    "search": [
+      {
+        "what": "The search finds the text with the answer among 129 texts, in the first five",
+        "right": 23,
+        "of": 26
+      }
+    ],
+    "tricks": [
+      {
+        "what": "More tricks: hidden orders for an AI are noticed",
+        "right": 22,
+        "of": 24
+      },
+      {
+        "what": "Harmless messages that sound like such orders are not suspected",
+        "right": 20,
+        "of": 24
+      }
+    ],
+    "answers": [
+      {
+        "what": "Questions answered with the right fact, or rightly not answered",
+        "right": 21,
+        "of": 22
+      },
+      {
+        "what": "The same, with questions that were not used to improve the agent",
+        "right": 17,
+        "of": 20
+      }
+    ]
+  },
+  "measured_on": "2026-12-25",
+  "ai": "qwen3:8b on this computer",
+  "first_try": "The first try on three companies that it had never seen gave 31 of 36, with 2 false alarms. The numbers below are from after the causes were fixed."
+}

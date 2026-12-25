@@ -1,0 +1,3 @@
+record_id,customer,service,worth_per_month,started_on,ends_on,charge_day
+S-1,Thursday yoga group,free room hire,200,2025-06-13,2025-08-31,1
+S-2,Brantwood Gym,free first-aid training,300,2026-11-02,,1

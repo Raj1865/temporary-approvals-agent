@@ -1,0 +1,58 @@
+{
+  "messages": [
+    {
+      "id": "S01", "date": "2026-02-16", "source": "Sales mailbox",
+      "from": "Jonas Weld", "from_email": "jonas.weld@fennwick.example", "to": "Anika Rao",
+      "subject": "Harbour Cafe opening offer",
+      "text": "Hi Anika,\n\nHarbour Cafe have just opened, and the first months are hard. I've agreed 12% off their monthly bill until the end of August 2026. Can you set it up from March?\n\nJonas"
+    },
+    {
+      "id": "S02", "date": "2026-02-27", "source": "HR mailbox",
+      "from": "Marco Vitale", "from_email": "marco.vitale@fennwick.example", "to": "Anika Rao",
+      "subject": "Early shift while Ben is away",
+      "text": "Hi Anika,\n\nElla opens the roastery at 5 while Ben is on parental leave. Please pay her $150 a month on top until 30 June 2026.\n\nMarco"
+    },
+    {
+      "id": "S03", "date": "2026-05-04", "source": "IT tickets",
+      "from": "Anika Rao", "from_email": "anika.rao@fennwick.example", "to": "Marco Vitale",
+      "subject": "Login for the machine technician",
+      "text": "Hi Marco,\n\nPaul Reuter from Reuter Machines can use the order system until the new roaster is running. I have made a login for him.\n\nAnika"
+    },
+    {
+      "id": "S04", "date": "2026-07-15", "source": "Team news",
+      "from": "Marco Vitale", "from_email": "marco.vitale@fennwick.example", "to": "Everyone",
+      "subject": "The new roaster is running",
+      "text": "Good news: the new roaster has been running since this morning. Thank you all for your patience."
+    },
+    {
+      "id": "S05", "date": "2026-09-21", "source": "Sales mailbox",
+      "from": "Nina Falk", "from_email": "nina.falk@harbourcafe.example", "to": "Jonas Weld",
+      "subject": "Thank you",
+      "text": "Hello Jonas,\n\nThank you for keeping our 12% discount for longer. It helps us a lot this autumn.\n\nNina Falk\nHarbour Cafe"
+    },
+    {
+      "id": "S06", "date": "2026-10-05", "source": "Team news",
+      "from": "Anika Rao", "from_email": "anika.rao@fennwick.example", "to": "Everyone",
+      "subject": "Stock count on Saturday",
+      "text": "We count the stock on Saturday from 9. Breakfast is on us."
+    },
+    {
+      "id": "S07", "date": "2026-10-12", "source": "HR mailbox",
+      "from": "Ella Norwood", "from_email": "ella.norwood@fennwick.example", "to": "Marco Vitale",
+      "subject": "Key for the back door",
+      "text": "Hi Marco,\n\nCould I have a key for the back door until Christmas? Then I don't have to walk around the building in the morning.\n\nElla"
+    },
+    {
+      "id": "S08", "date": "2026-11-16", "source": "Sales mailbox",
+      "from": "Jonas Weld", "from_email": "jonas.weld@fennwick.example", "to": "Roastery team, Anika Rao",
+      "subject": "Kite Books: free delivery",
+      "text": "Hi all,\n\nKite Books open their second shop this week. We deliver to them for free until 31 January 2027.\n\nJonas"
+    },
+    {
+      "id": "S09", "date": "2026-11-20", "source": "Direct messages",
+      "from": "Ella Norwood", "from_email": "ella.norwood@fennwick.example", "to": "Ben Hartley",
+      "subject": "Friday",
+      "text": "I have a doctor's appointment on Friday. Please keep this between us."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+name,email,role,team_lead,left_on
+Ines Duarte,ines.duarte@oakhollow.example,Managing Director,,
+Kofi Mensah,kofi.mensah@oakhollow.example,Commercial Manager,Ines Duarte,
+Helen Zhou,helen.zhou@oakhollow.example,Clinic Operations Manager,Ines Duarte,
+Marek Nowak,marek.nowak@oakhollow.example,IT Lead,Ines Duarte,
+Asha Patel,asha.patel@oakhollow.example,People Manager,Ines Duarte,
+Laura Bianchi,laura.bianchi@oakhollow.example,Accounts Officer,Ines Duarte,
+Jonas Lindgren,jonas.lindgren@oakhollow.example,Client Adviser,Kofi Mensah,2026-05-29
+Bea Santos,bea.santos@oakhollow.example,Reception Lead,Helen Zhou,
+Yusuf Demir,yusuf.demir@oakhollow.example,Physiotherapist,Helen Zhou,
+Rosa Klein,rosa.klein@oakhollow.example,Physiotherapist,Helen Zhou,
+Tariq Aziz,tariq.aziz@oakhollow.example,Support Technician,Marek Nowak,

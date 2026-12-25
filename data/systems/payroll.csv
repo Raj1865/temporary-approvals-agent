@@ -1,0 +1,4 @@
+record_id,payment,people,amount_each_per_month,started_on,ends_on,charge_day
+P-301,Night crew allowance,Ravi Iyer; Chloe Martin; Femi Adeyemi; Lukas Weber; Mei Tanaka; Carlos Vega,400,2025-11-01,,20
+P-302,Stock count double pay,Ravi Iyer; Chloe Martin; Lukas Weber,180,2025-11-22,2025-11-23,20
+P-303,First aider allowance,Elena Petrova; Daniel Cho,25,2023-04-01,,20

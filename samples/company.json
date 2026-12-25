@@ -1,0 +1,9 @@
+{
+  "note": "A small made-up company to try the upload with.",
+  "name": "Fennwick Coffee",
+  "currency": "$",
+  "agreed_sources": ["Sales mailbox", "HR mailbox", "IT tickets", "Team news"],
+  "groups": {
+    "Roastery team": ["Marco Vitale", "Ella Norwood", "Ben Hartley"]
+  }
+}

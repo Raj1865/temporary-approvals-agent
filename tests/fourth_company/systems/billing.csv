@@ -1,0 +1,6 @@
+record_id,customer,price_per_month,discount_percent,started_on,ends_on,charge_day
+B1,Rosehill Weddings,3000,15,2025-03-01,,1
+B2,Copperfield School,1600,10,2025-09-01,,1
+B3,Old Mill Theatre,2200,20,2025-11-01,2026-04-30,1
+B4,Fernley Rugby Club,900,5,2026-02-01,,1
+B5,Harbour Lights Hotel,4000,12,2026-06-01,,1

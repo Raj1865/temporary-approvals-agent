@@ -1,0 +1,3 @@
+record_id,payment,people,amount_each_per_month,started_on,ends_on,charge_day
+P1,Van driving allowance,Wes Harlow; Nina Castellano,120,2025-06-01,,28
+P2,First aid course pay,Amara Diallo,60,2026-09-01,2026-12-31,28

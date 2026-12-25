@@ -1,0 +1,5 @@
+record_id,person,outside_firm,system,level,started_on,ends_on,last_used_on
+A-1,Luka Marin,FrostByte Security,camera system,admin,2025-04-22,,2025-05-23
+A-2,Theo Marsh,,stock scanner,editor,2025-11-04,,2025-12-11
+A-3,Bramley Audit (accountants),Bramley Audit,accounts package,view-only,2026-05-19,2026-06-01,2026-05-29
+A-4,Callum Reid,,stock scanner,admin,2023-02-06,,2026-12-21

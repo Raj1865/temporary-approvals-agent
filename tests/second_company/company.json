@@ -1,0 +1,9 @@
+{
+  "note": "A second made-up company. Its messages were written before the agent ever saw them, to test it fairly.",
+  "name": "Oakhollow Clinics",
+  "today": "2026-12-24",
+  "agreed_sources": ["Client deals", "IT requests", "People team", "Clinic operations", "Client mailbox", "Announcements"],
+  "groups": {
+    "Clinic staff": ["Helen Zhou", "Bea Santos", "Yusuf Demir", "Rosa Klein"]
+  }
+}

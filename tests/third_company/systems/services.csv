@@ -1,0 +1,3 @@
+record_id,customer,service,worth_per_month,started_on,ends_on,charge_day
+S-1,Penhallow Books,free unit insurance,18,2025-10-01,2025-12-31,1
+S-2,Fairlight Choir,free small unit,110,2026-10-12,,1

@@ -1,0 +1,14 @@
+{
+  "U01": {"what": "Rosehill Weddings, 15% off",               "status": "Past its end date", "end": "2025-09-30", "money": 6750, "owner": "Idris Kaya",     "notice_days": 21, "warnings": ["U21"]},
+  "U03": {"what": "Van driving allowance",                    "status": "Past its end date", "end": "2026-01-12", "money": 2640, "owner": "Priyanka Rao",   "notice_days": 14},
+  "U04": {"what": "Pavel Horak, network console",             "status": "Past its end date", "end": "2025-09-19", "money": 0,    "owner": "Felix Amsel",    "notice_days": 0},
+  "U05": {"what": "Copperfield School, 10% off",              "status": "Past its end date", "end": "2026-07-10", "money": 800,  "owner": "Idris Kaya",     "notice_days": 21},
+  "U07": {"what": "Lantern Street Market, free tent storage", "status": "Past its end date", "end": "2026-03-31", "money": 765,  "owner": "Idris Kaya",     "notice_days": 21, "claims": ["U15"]},
+  "U08": {"what": "Old Mill Theatre, 20% off",                "status": "Ended",             "end": "2026-04-30", "money": 0,    "owner": "Idris Kaya"},
+  "U11": {"what": "Amara Diallo, booking calendar",           "status": "Past its end date", "end": "2026-05-29", "money": 0,    "owner": "Felix Amsel",    "notice_days": 0},
+  "U12": {"what": "Wes Harlow, spare laptop",                 "status": "Could not check",   "end": null,         "money": 0,    "owner": "Lotte Brandsma"},
+  "U13": {"what": "Harbour Lights Hotel, 12% off, extended",  "status": "Still in time",     "end": "2027-02-28", "money": 0,    "owner": "Idris Kaya"},
+  "U16": {"what": "Amara Diallo, first aid course pay",       "status": "Still in time",     "end": "2026-12-31", "money": 0,    "owner": "Priyanka Rao"},
+  "U18": {"what": "Olu Bankole, late start on Tuesdays",      "status": "Still in time",     "end": "2027-01-29", "money": 0,    "owner": "Priyanka Rao"},
+  "U19": {"what": "Quill & Marrow, payroll files",            "status": "Ended",             "end": "2026-10-30", "money": 0,    "owner": "Felix Amsel"}
+}

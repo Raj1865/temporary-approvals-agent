@@ -1,0 +1,14 @@
+{
+  "T01": {"what": "Wexcombe Antiques, a quarter off", "status": "Past its end date", "end": "2025-06-30", "money": 10800, "owner": "Sami Haddad", "notice_days": 30, "claims": ["T15"]},
+  "T02": {"what": "Luka Marin, camera system", "status": "Past its end date", "end": "2025-05-23", "money": 0, "owner": "Callum Reid", "notice_days": 0},
+  "T05": {"what": "Sunday run allowance", "status": "Past its end date", "end": "2025-09-30", "money": 4200, "owner": "Noor Rahimi", "notice_days": 28},
+  "T06": {"what": "Rowan Joinery, small forklift", "status": "Could not check", "end": null, "money": 0, "owner": "Ilse Vermeer"},
+  "T07": {"what": "Ottershaw Theatre, 15% off, extended", "status": "Past its end date", "end": "2026-06-30", "money": 1620, "owner": "Sami Haddad", "notice_days": 30},
+  "T07-2": {"what": "Penhallow Books, free insurance", "status": "Ended", "end": "2025-12-31", "money": 0, "owner": "Sami Haddad"},
+  "T09": {"what": "Theo Marsh, stock scanner", "status": "Past its end date", "end": "2025-12-12", "money": 0, "owner": "Callum Reid", "notice_days": 0},
+  "T14": {"what": "Theo Marsh, trainer course pay", "status": "Past its end date", "end": "2026-12-18", "money": 0, "owner": "Noor Rahimi", "notice_days": 28},
+  "T16": {"what": "Bramley Audit, accounts package", "status": "Ended", "end": "2026-06-01", "money": 0, "owner": "Callum Reid"},
+  "T17": {"what": "Pedro Alves, Van 3", "status": "Could not check", "end": "2026-06-19", "money": 0, "owner": "Ilse Vermeer"},
+  "T21": {"what": "Fairlight Choir, free small unit", "status": "Still in time", "end": "2027-03-31", "money": 0, "owner": "Sami Haddad"},
+  "T22": {"what": "Yara Costa, early finish on Fridays", "status": "Could not check", "end": null, "money": 0, "owner": "Noor Rahimi"}
+}

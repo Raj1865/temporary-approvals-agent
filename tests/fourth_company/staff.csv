@@ -1,0 +1,12 @@
+name,email,role,team_lead,left_on
+Harriet Boone,harriet.boone@thistledown.example,Managing Director,,
+Idris Kaya,idris.kaya@thistledown.example,Sales Lead,Harriet Boone,
+Lotte Brandsma,lotte.brandsma@thistledown.example,Operations Manager,Harriet Boone,
+Priyanka Rao,priyanka.rao@thistledown.example,People and Office Manager,Harriet Boone,
+Felix Amsel,felix.amsel@thistledown.example,IT Support,Harriet Boone,
+Joan Whitby,joan.whitby@thistledown.example,Accountant,Harriet Boone,
+Tomas Eklund,tomas.eklund@thistledown.example,Sales Rep,Idris Kaya,2026-08-28
+Nina Castellano,nina.castellano@thistledown.example,Crew Lead,Lotte Brandsma,
+Wes Harlow,wes.harlow@thistledown.example,Crew Member,Lotte Brandsma,
+Amara Diallo,amara.diallo@thistledown.example,Crew Member,Lotte Brandsma,
+Olu Bankole,olu.bankole@thistledown.example,Driver,Lotte Brandsma,
